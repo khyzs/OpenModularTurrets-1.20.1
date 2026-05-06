@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    }
+  },
+  "pattern": [
+    "IHI",
+    "HCH",
+    "IHI"
+  ],
+  "result": {
+    "item": "openmodularturrets:addon_recycler"
+  },
+  "show_notification": true
+}

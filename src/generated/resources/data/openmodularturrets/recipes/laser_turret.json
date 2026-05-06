@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "openmodularturrets:barrel_tier_three"
+    },
+    "C": {
+      "item": "openmodularturrets:chamber_tier_four"
+    },
+    "I": {
+      "item": "minecraft:diamond"
+    },
+    "O": {
+      "item": "openmodularturrets:io_bus"
+    },
+    "S": {
+      "item": "openmodularturrets:sensor_tier_one"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "SCS",
+    "IOI"
+  ],
+  "result": {
+    "item": "openmodularturrets:laser_turret"
+  },
+  "show_notification": true
+}

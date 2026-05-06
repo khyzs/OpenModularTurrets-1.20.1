@@ -1,0 +1,7 @@
+{
+  "parent": "openmodularturrets:block/expander",
+  "textures": {
+    "side": "openmodularturrets:block/base_addon_potentia",
+    "top": "openmodularturrets:block/base_addon_potentia"
+  }
+}

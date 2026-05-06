@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "RBR",
+    "BDB",
+    "RBR"
+  ],
+  "result": {
+    "item": "openmodularturrets:upgrade_fire_rate"
+  },
+  "show_notification": true
+}

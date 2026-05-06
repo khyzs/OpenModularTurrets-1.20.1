@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "minecraft:chest"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    }
+  },
+  "pattern": [
+    "IEI",
+    "ECE",
+    "IEI"
+  ],
+  "result": {
+    "item": "openmodularturrets:base_addon_loot_deleter"
+  },
+  "show_notification": true
+}

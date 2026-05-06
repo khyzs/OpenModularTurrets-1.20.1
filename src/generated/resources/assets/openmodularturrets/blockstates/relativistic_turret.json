@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "openmodularturrets:block/relativistic_turret"
+    }
+  }
+}

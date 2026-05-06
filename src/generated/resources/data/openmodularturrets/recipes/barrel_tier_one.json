@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "I I",
+    "I I",
+    "IRI"
+  ],
+  "result": {
+    "item": "openmodularturrets:barrel_tier_one"
+  },
+  "show_notification": true
+}

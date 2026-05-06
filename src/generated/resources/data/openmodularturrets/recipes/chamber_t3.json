@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "item": "minecraft:diamond"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "IRI",
+    "R R",
+    "IRI"
+  ],
+  "result": {
+    "item": "openmodularturrets:chamber_tier_three"
+  },
+  "show_notification": true
+}

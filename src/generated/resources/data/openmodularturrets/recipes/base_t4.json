@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": {
+      "item": "openmodularturrets:chamber_tier_four"
+    },
+    "I": {
+      "item": "minecraft:emerald"
+    },
+    "O": {
+      "item": "openmodularturrets:io_bus"
+    },
+    "S": {
+      "item": "openmodularturrets:sensor_tier_four"
+    }
+  },
+  "pattern": [
+    "ISI",
+    "SCS",
+    "IOI"
+  ],
+  "result": {
+    "item": "openmodularturrets:turret_base_tier_four"
+  },
+  "show_notification": true
+}

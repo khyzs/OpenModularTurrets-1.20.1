@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "openmodularturrets:barrel_tier_two"
+    },
+    "C": {
+      "item": "openmodularturrets:chamber_tier_two"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "O": {
+      "item": "openmodularturrets:io_bus"
+    },
+    "S": {
+      "item": "openmodularturrets:sensor_tier_one"
+    }
+  },
+  "pattern": [
+    "IBI",
+    "SCS",
+    "IOI"
+  ],
+  "result": {
+    "item": "openmodularturrets:machine_gun_turret"
+  },
+  "show_notification": true
+}

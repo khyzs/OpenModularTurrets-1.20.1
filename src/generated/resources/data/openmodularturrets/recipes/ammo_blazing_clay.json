@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "item": "minecraft:blaze_powder"
+    },
+    "C": {
+      "item": "minecraft:clay_ball"
+    },
+    "G": {
+      "item": "minecraft:gunpowder"
+    }
+  },
+  "pattern": [
+    "BCB",
+    "CGC",
+    "BCB"
+  ],
+  "result": {
+    "count": 4,
+    "item": "openmodularturrets:ammo_blazing_clay"
+  },
+  "show_notification": true
+}

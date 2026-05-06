@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "O": {
+      "item": "openmodularturrets:io_bus"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "IRI",
+    "ROR",
+    "IRI"
+  ],
+  "result": {
+    "item": "openmodularturrets:addon_serial_port"
+  },
+  "show_notification": true
+}

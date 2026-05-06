@@ -1,0 +1,19 @@
+{
+  "values": [
+    "openmodularturrets:turret_base_tier_one",
+    "openmodularturrets:turret_base_tier_two",
+    "openmodularturrets:turret_base_tier_three",
+    "openmodularturrets:turret_base_tier_four",
+    "openmodularturrets:turret_base_tier_five",
+    "openmodularturrets:laser_turret",
+    "openmodularturrets:machine_gun_turret",
+    "openmodularturrets:incendiary_turret",
+    "openmodularturrets:rocket_turret",
+    "openmodularturrets:grenade_turret",
+    "openmodularturrets:rail_gun_turret",
+    "openmodularturrets:disposable_item_turret",
+    "openmodularturrets:potato_cannon_turret",
+    "openmodularturrets:relativistic_turret",
+    "openmodularturrets:teleporter_turret"
+  ]
+}

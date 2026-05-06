@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "E": {
+      "item": "minecraft:ender_pearl"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "pattern": [
+    "RER",
+    "EDE",
+    "RER"
+  ],
+  "result": {
+    "item": "openmodularturrets:upgrade_range"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "openmodularturrets:block/base_addon_potentia",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "openmodularturrets:block/base_addon_potentia",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "openmodularturrets:block/base_addon_potentia"
+    },
+    "facing=south": {
+      "model": "openmodularturrets:block/base_addon_potentia",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "openmodularturrets:block/base_addon_potentia",
+      "x": -90
+    },
+    "facing=west": {
+      "model": "openmodularturrets:block/base_addon_potentia",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "S": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "pattern": [
+    "IEI",
+    "ESE",
+    "IEI"
+  ],
+  "result": {
+    "item": "openmodularturrets:addon_fake_drops"
+  },
+  "show_notification": true
+}

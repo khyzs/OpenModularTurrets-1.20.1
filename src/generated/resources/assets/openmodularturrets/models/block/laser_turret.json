@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:builtin/entity",
+  "textures": {
+    "particle": "openmodularturrets:block/laser_turret"
+  }
+}
